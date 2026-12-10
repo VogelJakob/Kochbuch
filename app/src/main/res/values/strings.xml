@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kochbuch</string>
+    <string name="empty_recipes">Noch keine Rezepte</string>
+    <string name="add_recipe">Rezept hinzufügen</string>
+</resources>
